@@ -10,7 +10,7 @@
     { "name": "JOIN_LIMITER", "namespace_id": "1002", "simple": { "limit": 10, "period": 60 } },
     { "name": "DISCORD_LIMITER", "namespace_id": "1003", "simple": { "limit": 10, "period": 60 } }
   ],
-  "vars": { "DISCORD_CLIENT_ID": "1564167068503376006", "REALTIME": "ably" },
+  "vars": { "DISCORD_CLIENT_ID": "1564167068503376006", "REALTIME": "do" },
   "durable_objects": { "bindings": [
       { "name": "DISCORD_GATEWAY", "class_name": "DiscordGateway" },
       { "name": "ROOM_HUB", "class_name": "RoomHub" }
