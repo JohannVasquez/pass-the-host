@@ -34,7 +34,7 @@ const open = async (groupId, token) => {
 }
 const lastPresence = (c) => c.frames.filter((f) => f.t === 'presence').at(-1)?.members ?? []
 
-assert.deepEqual((await call('/config')).body, { realtime: 'ably' })
+assert.deepEqual((await call('/config')).body, { realtime: 'do' })
 
 const [hostToken, friendToken, outsiderToken] = await Promise.all([device(), device(), device()])
 const group = (await call('/groups', hostToken, { method: 'POST', body: JSON.stringify({ name: 'room check' }) })).body
